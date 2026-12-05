@@ -8,6 +8,8 @@
 - Specialty: Obstetrics and gynaecology (Kadın Hastalıkları ve Doğum)
 - Practice: Özel Küçükçekmece Hastanesi, Yeni Mahalle, İnönü Caddesi No:140, 34290 Küçükçekmece / İstanbul, Türkiye
 - Phone and WhatsApp: +90 545 471 75 79
+- Consultation hours: Monday–Friday 09:00–17:00, Saturday 09:00–13:00, Sunday closed
+- Patients come from Küçükçekmece (Halkalı, Sefaköy, Atakent) and nearby districts: Avcılar, Başakşehir, Bakırköy, Bahçelievler, Esenyurt, Beylikdüzü
 - Website: https://drumutyolal.com/
 - Instagram: https://www.instagram.com/opdrumutyolal/
 - Hospital profile: https://kucukcekmecehastanesi.com.tr/op-dr-umut-yolal/
@@ -30,6 +32,7 @@
 
 - [Ana sayfa / Home](https://drumutyolal.com/)
 - [Hakkımda / About](https://drumutyolal.com/hakkimda)
+- [Küçükçekmece ve çevresi: adres, ulaşım, muayene saatleri](https://drumutyolal.com/kucukcekmece-kadin-dogum-uzmani)
 - [İletişim / Contact (Turkish)](https://drumutyolal.com/iletisim)
 - [Contact (English)](https://drumutyolal.com/en)
 - [Contact (French)](https://drumutyolal.com/fr)
