@@ -73,10 +73,10 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/kisirlik-tedavisi</loc>
-  </url>
+    <lastmod>2026-12-05</lastmod></url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/yumurta-catlatma-tedavisi</loc>
-  </url>
+    <lastmod>2026-12-05</lastmod></url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/asilama-tedavisi</loc>
     <lastmod>2026-12-05</lastmod>
@@ -360,6 +360,10 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/hpv-pozitif</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/uzmanliklar/gebe-kalamiyorum</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
