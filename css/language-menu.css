@@ -1,4 +1,4 @@
-.header-language{position:relative;flex:none;color:var(--primary-dark);font-size:.85rem}
+.header-language{position:relative;overflow:visible;z-index:40;flex:none;color:var(--primary-dark);font-size:.85rem}
 .header-language summary{display:flex;align-items:center;gap:.35rem;list-style:none;cursor:pointer;padding:.4rem .55rem;border:1px solid currentColor;border-radius:.4rem;line-height:1.2}
 .header-language summary::-webkit-details-marker{display:none}
 .header-language summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);margin-top:-.2rem}
