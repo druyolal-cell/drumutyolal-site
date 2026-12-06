@@ -55,7 +55,8 @@
 - [Smear ve HPV taraması / Cervical screening](https://drumutyolal.com/uzmanliklar/smear-hpv-taramasi)
 - [HPV pozitif çıktıysa: anlamı ve sonraki adımlar / HPV positive result: what next](https://drumutyolal.com/uzmanliklar/hpv-pozitif)
 - [HPV değerlendirmesi](https://drumutyolal.com/uzmanliklar/hpv-degerlendirmesi)
-- [Kolposkopi ve LEEP](https://drumutyolal.com/uzmanliklar/kolposkopi-leep)
+- [Ağrısız kolposkopi (sedasyonla) ve LEEP](https://drumutyolal.com/uzmanliklar/kolposkopi-leep): Kolposkopi Özel Küçükçekmece Hastanesi'nde sedasyon altında yapılır; gerekirse biyopsi aynı seansta alınır, hasta aynı gün eve döner.
+- [Smear sonucu anormal: ASC-US, LSIL, ASC-H, HSIL, AGC](https://drumutyolal.com/uzmanliklar/smear-sonucu-anormal)
 - [HPV aşısı / HPV vaccination](https://drumutyolal.com/uzmanliklar/hpv-asisi)
 - [Genital siğil tedavisi / Genital warts](https://drumutyolal.com/uzmanliklar/hpv-genital-sigil-tedavisi)
 - [Kriyoterapi ve koterizasyon](https://drumutyolal.com/uzmanliklar/kriyoterapi-koterizasyon)
