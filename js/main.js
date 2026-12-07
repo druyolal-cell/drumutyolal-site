@@ -60,14 +60,20 @@ document.addEventListener('DOMContentLoaded',function(){
     });
   }
 
-  if(savedConsent==='granted'){
-    updateConsent(true);
-  }else if(savedConsent!=='denied'){
+  var lang=(document.documentElement.lang||'tr').slice(0,2);
+  var TEXTS={
+    tr:{label:'Çerez tercihleri',text:'Site kullanımını ve reklamlarımızın performansını ölçmek için analiz ve reklam ölçüm çerezleri kullanmak istiyoruz. Bu izin reklam kişiselleştirmesi için kullanılmaz. Reddetmeniz siteyi kullanmanızı engellemez.',link:'/cerez-politikasi',linkText:'Çerez Politikası',deny:'Reddet',accept:'Kabul et'},
+    en:{label:'Cookie preferences',text:'We would like to use analytics and advertising measurement cookies to understand how the site is used and how our ads perform. This consent is not used for personalised advertising. Declining does not stop you from using the site.',link:'/en/cerez-politikasi',linkText:'Cookie policy',deny:'Decline',accept:'Accept'},
+    fr:{label:'Préférences de cookies',text:'Nous souhaitons utiliser des cookies de mesure d’audience et de mesure publicitaire pour comprendre l’utilisation du site et la performance de nos annonces. Ce consentement n’est pas utilisé pour la publicité personnalisée. Refuser ne vous empêche pas d’utiliser le site.',link:'/fr/cerez-politikasi',linkText:'Politique relative aux cookies',deny:'Refuser',accept:'Accepter'}
+  };
+  var T=TEXTS[lang]||TEXTS.tr;
+
+  function showNotice(){
     var notice=document.createElement('div');
     notice.setAttribute('role','dialog');
-    notice.setAttribute('aria-label','Çerez tercihleri');
+    notice.setAttribute('aria-label',T.label);
     notice.style.cssText='position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:9999;max-width:760px;margin:auto;padding:1rem 1.1rem;background:#fff;color:#222;border:1px solid #ddd;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.18);font:14px/1.45 Inter,Arial,sans-serif';
-    notice.innerHTML='<div style="margin-bottom:.75rem">Site kullanımını ve reklamlarımızın performansını ölçmek için analiz ve reklam ölçüm çerezleri kullanmak istiyoruz. Bu izin reklam kişiselleştirmesi için kullanılmaz. Reddetmeniz siteyi kullanmanızı engellemez. <a href="/kvkk" style="color:#a51955">KVKK metni</a></div><div style="display:flex;gap:.6rem;justify-content:flex-end"><button type="button" data-consent="denied" style="padding:.55rem .9rem;border:1px solid #bbb;border-radius:8px;background:#fff;cursor:pointer">Reddet</button><button type="button" data-consent="granted" style="padding:.55rem .9rem;border:0;border-radius:8px;background:#a51955;color:#fff;cursor:pointer">Kabul et</button></div>';
+    notice.innerHTML='<div style="margin-bottom:.75rem">'+T.text+' <a href="'+T.link+'" style="color:#a51955">'+T.linkText+'</a></div><div style="display:flex;gap:.6rem;justify-content:flex-end"><button type="button" data-consent="denied" style="padding:.55rem .9rem;border:1px solid #bbb;border-radius:8px;background:#fff;cursor:pointer">'+T.deny+'</button><button type="button" data-consent="granted" style="padding:.55rem .9rem;border:0;border-radius:8px;background:#a51955;color:#fff;cursor:pointer">'+T.accept+'</button></div>';
     document.body.appendChild(notice);
     notice.addEventListener('click',function(e){
       var button=e.target.closest('[data-consent]');
@@ -78,6 +84,33 @@ document.addEventListener('DOMContentLoaded',function(){
       notice.remove();
     });
   }
+
+  if(savedConsent==='granted'){
+    updateConsent(true);
+  }else if(savedConsent!=='denied'){
+    showNotice();
+  }
+
+  // KVKK sayfasındaki "Çerez tercihlerimi değiştir" düğmesi: izni geri al ve tercih penceresini yeniden göster
+  document.addEventListener('click',function(e){
+    var reset=e.target.closest('[data-cookie-reset]');
+    if(!reset)return;
+    try{localStorage.removeItem(consentKey);}catch(err){}
+    updateConsent(false);
+    // Daha önce kaydedilmiş Google Analytics / Google Ads çerezlerini sil
+    document.cookie.split(';').forEach(function(c){
+      var name=c.split('=')[0].trim();
+      if(/^(_ga|_gid|_gcl_)/.test(name)){
+        var host=location.hostname.replace(/^www\./,'');
+        ['', ';domain='+host, ';domain=.'+host].forEach(function(d){
+          document.cookie=name+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d;
+        });
+      }
+    });
+    var old=document.querySelector('[role="dialog"][aria-label="'+T.label+'"]');
+    if(old)old.remove();
+    showNotice();
+  });
 
   document.addEventListener('click',function(e){
     var link=e.target.closest('a[href]');
