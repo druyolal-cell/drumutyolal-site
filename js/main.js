@@ -91,6 +91,20 @@ document.addEventListener('DOMContentLoaded',function(){
     showNotice();
   }
 
+  // Harita yalnızca ziyaretçi "Haritayı göster" dediğinde Google Haritalar'dan yüklenir
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('[data-map-load]');
+    if(!btn)return;
+    var box=btn.closest('.map-consent');
+    if(!box)return;
+    var f=document.createElement('iframe');
+    f.src=box.getAttribute('data-map-src');
+    f.title=box.getAttribute('data-map-title')||'';
+    f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
+    f.setAttribute('style',box.getAttribute('style').split(';display:flex')[0]);
+    box.replaceWith(f);
+  });
+
   // KVKK sayfasındaki "Çerez tercihlerimi değiştir" düğmesi: izni geri al ve tercih penceresini yeniden göster
   document.addEventListener('click',function(e){
     var reset=e.target.closest('[data-cookie-reset]');
