@@ -62,9 +62,9 @@ document.addEventListener('DOMContentLoaded',function(){
 
   var lang=(document.documentElement.lang||'tr').slice(0,2);
   var TEXTS={
-    tr:{label:'Çerez tercihleri',text:'Site kullanımını ve reklamlarımızın performansını ölçmek için analiz ve reklam ölçüm çerezleri kullanmak istiyoruz. Bu izin reklam kişiselleştirmesi için kullanılmaz. Reddetmeniz siteyi kullanmanızı engellemez.',link:'/kvkk',linkText:'KVKK metni',deny:'Reddet',accept:'Kabul et'},
-    en:{label:'Cookie preferences',text:'We would like to use analytics and advertising measurement cookies to understand how the site is used and how our ads perform. This consent is not used for personalised advertising. Declining does not stop you from using the site.',link:'/en/kvkk',linkText:'Privacy notice',deny:'Decline',accept:'Accept'},
-    fr:{label:'Préférences de cookies',text:'Nous souhaitons utiliser des cookies de mesure d’audience et de mesure publicitaire pour comprendre l’utilisation du site et la performance de nos annonces. Ce consentement n’est pas utilisé pour la publicité personnalisée. Refuser ne vous empêche pas d’utiliser le site.',link:'/fr/kvkk',linkText:'Notice de confidentialité',deny:'Refuser',accept:'Accepter'}
+    tr:{label:'Çerez tercihleri',text:'Site kullanımını ve reklamlarımızın performansını ölçmek için analiz ve reklam ölçüm çerezleri kullanmak istiyoruz. Bu izin reklam kişiselleştirmesi için kullanılmaz. Reddetmeniz siteyi kullanmanızı engellemez.',link:'/cerez-politikasi',linkText:'Çerez Politikası',deny:'Reddet',accept:'Kabul et'},
+    en:{label:'Cookie preferences',text:'We would like to use analytics and advertising measurement cookies to understand how the site is used and how our ads perform. This consent is not used for personalised advertising. Declining does not stop you from using the site.',link:'/en/cerez-politikasi',linkText:'Cookie policy',deny:'Decline',accept:'Accept'},
+    fr:{label:'Préférences de cookies',text:'Nous souhaitons utiliser des cookies de mesure d’audience et de mesure publicitaire pour comprendre l’utilisation du site et la performance de nos annonces. Ce consentement n’est pas utilisé pour la publicité personnalisée. Refuser ne vous empêche pas d’utiliser le site.',link:'/fr/cerez-politikasi',linkText:'Politique relative aux cookies',deny:'Refuser',accept:'Accepter'}
   };
   var T=TEXTS[lang]||TEXTS.tr;
 
