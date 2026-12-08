@@ -209,14 +209,6 @@
     <loc>https://drumutyolal.com/fr/uzmanliklar/dogum-kontrol-yontemleri</loc>
   </url>
   <url>
-    <loc>https://drumutyolal.com/en/uzmanliklar/hpv-degerlendirmesi</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/fr/uzmanliklar/hpv-degerlendirmesi</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
     <loc>https://drumutyolal.com/en/uzmanliklar/smear-hpv-taramasi</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -249,12 +241,6 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/fr/uzmanliklar/kriyoterapi-koterizasyon</loc>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/en/uzmanliklar/kisirlik-tedavisi</loc>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/fr/uzmanliklar/kisirlik-tedavisi</loc>
   </url>
   <url>
     <loc>https://drumutyolal.com/en/uzmanliklar/yumurta-catlatma-tedavisi</loc>
@@ -379,6 +365,38 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/gebelikte-tarama-testleri</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/en/uzmanliklar/hpv-pozitif</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/fr/uzmanliklar/hpv-pozitif</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/en/uzmanliklar/smear-sonucu-anormal</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/fr/uzmanliklar/smear-sonucu-anormal</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/en/uzmanliklar/leep-konizasyon</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/fr/uzmanliklar/leep-konizasyon</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/en/uzmanliklar/gebe-kalamiyorum</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/fr/uzmanliklar/gebe-kalamiyorum</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
