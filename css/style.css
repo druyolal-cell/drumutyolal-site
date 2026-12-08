@@ -220,3 +220,7 @@ article details p{padding:0 1.3rem 1.1rem}
   .mobile-contact-directions{background:var(--primary-dark)}
   .mobile-contact-appointments{background:var(--btn)}
 }
+.tablo-kap{overflow-x:auto;margin:1rem 0}
+.bilgi-tablo{width:100%;border-collapse:collapse;font-size:.92rem;min-width:560px}
+.bilgi-tablo th,.bilgi-tablo td{border:1px solid #e6d7e0;padding:.55rem .7rem;text-align:left;vertical-align:top}
+.bilgi-tablo th{background:var(--bg-soft,#faf3f7);color:var(--primary-dark)}
