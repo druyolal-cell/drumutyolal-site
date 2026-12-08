@@ -38,6 +38,8 @@
 - [Contact (French)](https://drumutyolal.com/fr)
 
 ### Pregnancy and birth
+- [Gebelikte tarama testleri: hangi test hangi haftada / Pregnancy screening tests by week](https://drumutyolal.com/uzmanliklar/gebelikte-tarama-testleri)
+- [Gebeliğin ilk haftalarında kanama / Bleeding in early pregnancy](https://drumutyolal.com/uzmanliklar/erken-gebelikte-kanama)
 - [Gebelik takibi / Antenatal care](https://drumutyolal.com/uzmanliklar/gebelik-takibi)
 - [3B / 4B ultrason](https://drumutyolal.com/uzmanliklar/dort-boyutlu-ultrason)
 - [NİPT – fetal DNA testi](https://drumutyolal.com/uzmanliklar/nipt-fetal-dna-testi)
@@ -45,6 +47,8 @@
 - [Sezaryen doğum / Caesarean birth](https://drumutyolal.com/uzmanliklar/sezaryen-dogum)
 
 ### Women's health
+- [Menopozdan sonra kanama / Postmenopausal bleeding](https://drumutyolal.com/uzmanliklar/menopoz-sonrasi-kanama)
+- [Ağrılı adet ve endometriozis / Painful periods and endometriosis](https://drumutyolal.com/uzmanliklar/endometriozis-agrili-adet)
 - [Adet düzensizliği / Irregular periods](https://drumutyolal.com/uzmanliklar/adet-duzensizligi-tedavisi)
 - [Menopoz / Menopause](https://drumutyolal.com/uzmanliklar/menopoz-tedavisi)
 - [Polikistik over sendromu / PCOS (English)](https://drumutyolal.com/en/uzmanliklar/polikistik-over-sendromu)
@@ -53,20 +57,16 @@
 
 ### Cervical health
 - [Smear ve HPV taraması / Cervical screening](https://drumutyolal.com/uzmanliklar/smear-hpv-taramasi)
-- [HPV pozitif çıktıysa: anlamı ve sonraki adımlar / HPV positive result: what next](https://drumutyolal.com/uzmanliklar/hpv-pozitif)
+- [HPV pozitif çıktıysa: anlamı ve sonraki adımlar / HPV positive result: what next](https://drumutyolal.com/uzmanliklar/hpv-pozitif) · [English](https://drumutyolal.com/en/uzmanliklar/hpv-pozitif) · [Français](https://drumutyolal.com/fr/uzmanliklar/hpv-pozitif)
 - [Ağrısız kolposkopi (sedasyonla) ve LEEP](https://drumutyolal.com/uzmanliklar/kolposkopi-leep): Kolposkopi Özel Küçükçekmece Hastanesi'nde sedasyon altında yapılır; gerekirse biyopsi aynı seansta alınır, hasta aynı gün eve döner.
-- [Smear sonucu anormal: ASC-US, LSIL, ASC-H, HSIL, AGC](https://drumutyolal.com/uzmanliklar/smear-sonucu-anormal)
-- [LEEP (konizasyon): CIN 2–CIN 3 tedavisi, sedasyonla](https://drumutyolal.com/uzmanliklar/leep-konizasyon)
+- [Smear sonucu anormal: ASC-US, LSIL, ASC-H, HSIL, AGC](https://drumutyolal.com/uzmanliklar/smear-sonucu-anormal) · [English](https://drumutyolal.com/en/uzmanliklar/smear-sonucu-anormal) · [Français](https://drumutyolal.com/fr/uzmanliklar/smear-sonucu-anormal)
+- [LEEP (konizasyon): CIN 2–CIN 3 tedavisi, sedasyonla](https://drumutyolal.com/uzmanliklar/leep-konizasyon) · [English](https://drumutyolal.com/en/uzmanliklar/leep-konizasyon) · [Français](https://drumutyolal.com/fr/uzmanliklar/leep-konizasyon)
 - [HPV aşısı / HPV vaccination](https://drumutyolal.com/uzmanliklar/hpv-asisi)
 - [Genital siğil tedavisi / Genital warts](https://drumutyolal.com/uzmanliklar/hpv-genital-sigil-tedavisi)
 - [Kriyoterapi ve koterizasyon](https://drumutyolal.com/uzmanliklar/kriyoterapi-koterizasyon)
 
 ### Fertility
-- [Gebelikte tarama testleri: hangi test hangi haftada / Pregnancy screening tests by week](https://drumutyolal.com/uzmanliklar/gebelikte-tarama-testleri)
-- [Gebeliğin ilk haftalarında kanama / Bleeding in early pregnancy](https://drumutyolal.com/uzmanliklar/erken-gebelikte-kanama)
-- [Menopozdan sonra kanama / Postmenopausal bleeding](https://drumutyolal.com/uzmanliklar/menopoz-sonrasi-kanama)
-- [Ağrılı adet ve endometriozis / Painful periods and endometriosis](https://drumutyolal.com/uzmanliklar/endometriozis-agrili-adet)
-- [Gebe kalamıyorum: ne zaman doktora gitmeli, testler ve tedavi basamakları / Trying to conceive: when to seek help, tests and treatment steps](https://drumutyolal.com/uzmanliklar/gebe-kalamiyorum)
+- [Gebe kalamıyorum: ne zaman doktora gitmeli, testler ve tedavi basamakları / Trying to conceive: when to seek help, tests and treatment steps](https://drumutyolal.com/uzmanliklar/gebe-kalamiyorum) · [English](https://drumutyolal.com/en/uzmanliklar/gebe-kalamiyorum) · [Français](https://drumutyolal.com/fr/uzmanliklar/gebe-kalamiyorum)
 - [Yumurta çatlatma / Ovulation induction](https://drumutyolal.com/uzmanliklar/yumurta-catlatma-tedavisi)
 - [Aşılama / IUI (English)](https://drumutyolal.com/en/uzmanliklar/asilama-tedavisi)
 - [Rahim filmi / HSG (English)](https://drumutyolal.com/en/uzmanliklar/rahim-filmi)
