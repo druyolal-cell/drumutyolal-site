@@ -134,6 +134,9 @@ document.addEventListener('DOMContentLoaded',function(){
       window.trackContact('whatsapp_click','whatsapp');
     }else if(/^tel:/i.test(href)){
       window.trackContact('phone_click','phone');
+    }else if(href.indexOf('https://www.google.com/maps/dir/')===0){
+      // Yol tarifi tıklaması: yalnızca GA4 olayı; Ads dönüşümü değildir.
+      window.trackContact('directions_click','directions');
     }
   });
 
