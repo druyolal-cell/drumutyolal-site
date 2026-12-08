@@ -51,10 +51,6 @@
     <loc>https://drumutyolal.com/uzmanliklar/dogum-kontrol-yontemleri</loc>
   </url>
   <url>
-    <loc>https://drumutyolal.com/uzmanliklar/hpv-degerlendirmesi</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
     <loc>https://drumutyolal.com/uzmanliklar/smear-hpv-taramasi</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -67,13 +63,11 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/hpv-genital-sigil-tedavisi</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/kriyoterapi-koterizasyon</loc>
   </url>
-  <url>
-    <loc>https://drumutyolal.com/uzmanliklar/kisirlik-tedavisi</loc>
-    <lastmod>2026-12-05</lastmod></url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/yumurta-catlatma-tedavisi</loc>
     <lastmod>2026-12-05</lastmod></url>
@@ -96,12 +90,14 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/idrar-kacirma-tedavisi</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/rahim-sarkmasi-tedavisi</loc>
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/genital-estetik</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/labioplasti</loc>
@@ -111,9 +107,6 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/perineoplasti</loc>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/uzmanliklar/dis-dudak-estetigi</loc>
   </url>
   <url>
     <loc>https://drumutyolal.com/en</loc>
@@ -305,9 +298,11 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/en/uzmanliklar/idrar-kacirma-tedavisi</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/fr/uzmanliklar/idrar-kacirma-tedavisi</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/en/uzmanliklar/rahim-sarkmasi-tedavisi</loc>
@@ -317,9 +312,11 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/en/uzmanliklar/genital-estetik</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/fr/uzmanliklar/genital-estetik</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/en/uzmanliklar/labioplasti</loc>
@@ -340,27 +337,12 @@
     <loc>https://drumutyolal.com/fr/uzmanliklar/perineoplasti</loc>
   </url>
   <url>
-    <loc>https://drumutyolal.com/en/uzmanliklar/dis-dudak-estetigi</loc>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/fr/uzmanliklar/dis-dudak-estetigi</loc>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/uzmanliklar/tot-operasyonu</loc>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/en/uzmanliklar/tot-operasyonu</loc>
-  </url>
-  <url>
-    <loc>https://drumutyolal.com/fr/uzmanliklar/tot-operasyonu</loc>
-  </url>
-  <url>
     <loc>https://drumutyolal.com/kucukcekmece-kadin-dogum-uzmani</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/hpv-pozitif</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/smear-sonucu-anormal</loc>
@@ -372,7 +354,7 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/uzmanliklar/gebe-kalamiyorum</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://drumutyolal.com/cerez-politikasi</loc>
@@ -382,5 +364,21 @@
   </url>
   <url>
     <loc>https://drumutyolal.com/fr/cerez-politikasi</loc>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/uzmanliklar/endometriozis-agrili-adet</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/uzmanliklar/erken-gebelikte-kanama</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/uzmanliklar/menopoz-sonrasi-kanama</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://drumutyolal.com/uzmanliklar/gebelikte-tarama-testleri</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
