@@ -58,6 +58,11 @@
 ### Cervical health
 - [Smear ve HPV taraması / Cervical screening](https://drumutyolal.com/uzmanliklar/smear-hpv-taramasi)
 - [HPV pozitif çıktıysa: anlamı ve sonraki adımlar / HPV positive result: what next](https://drumutyolal.com/uzmanliklar/hpv-pozitif) · [English](https://drumutyolal.com/en/uzmanliklar/hpv-pozitif) · [Français](https://drumutyolal.com/fr/uzmanliklar/hpv-pozitif)
+- [HPV 16 veya 18 pozitif: neden kolposkopi önerilir](https://drumutyolal.com/uzmanliklar/hpv-16-18-pozitif)
+- [HPV 31, 33, 45, 52, 58 ve diğer yüksek riskli tipler pozitif](https://drumutyolal.com/uzmanliklar/hpv-yuksek-riskli-tipler)
+- [HPV pozitif kanser demek mi? Risk ve süre](https://drumutyolal.com/uzmanliklar/hpv-kanser-riski)
+- [HPV pozitif: eş, ilişki ve bulaş](https://drumutyolal.com/uzmanliklar/hpv-es-ve-iliski)
+- [HPV negatife döner mi? Kontrol testi ne zaman](https://drumutyolal.com/uzmanliklar/hpv-negatife-doner-mi)
 - [Ağrısız kolposkopi (sedasyonla) ve LEEP](https://drumutyolal.com/uzmanliklar/kolposkopi-leep): Kolposkopi Özel Küçükçekmece Hastanesi'nde sedasyon altında yapılır; gerekirse biyopsi aynı seansta alınır, hasta aynı gün eve döner.
 - [Smear sonucu anormal: ASC-US, LSIL, ASC-H, HSIL, AGC](https://drumutyolal.com/uzmanliklar/smear-sonucu-anormal) · [English](https://drumutyolal.com/en/uzmanliklar/smear-sonucu-anormal) · [Français](https://drumutyolal.com/fr/uzmanliklar/smear-sonucu-anormal)
 - [HPV aşısı / HPV vaccination](https://drumutyolal.com/uzmanliklar/hpv-asisi)
