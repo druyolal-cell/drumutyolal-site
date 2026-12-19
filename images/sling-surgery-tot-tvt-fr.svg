@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" role="img" aria-labelledby="t d"><title id="t">TVT (voie rétropubienne) / TOT (voie transobturatrice)</title><desc id="d">Schéma du trajet de la bandelette dans les interventions TVT et TOT</desc><style>.h{font:600 15px Inter,Arial,sans-serif;fill:#6d1f5c}.s{font:12px Inter,Arial,sans-serif;fill:#444}.tl{fill:#a53a8f;font-weight:600}.bladder{fill:#fbe9d7;stroke:#d9a777;stroke-width:1.5}.urethra{fill:#f6d9c4;stroke:#d9a777;stroke-width:1.5}.bone{fill:none;stroke:#cfc6bd;stroke-width:14;stroke-linecap:round}.sym{fill:#e2dbd3;stroke:#b8afa6}.foramen{fill:#fff;stroke:#b8afa6;stroke-width:1.5}.tape{fill:none;stroke:#a53a8f;stroke-width:4;stroke-linecap:round}.dash{stroke-dasharray:6 5}.exit{fill:#a53a8f}</style><rect width="740" height="340" fill="#fff"/><text x="180" y="26" text-anchor="middle" class="h">TVT (voie rétropubienne)</text>
+<ellipse cx="180" cy="100" rx="34" ry="28" class="bladder"/>
+<text x="180" y="104" text-anchor="middle" class="s">Vessie</text>
+<rect x="174" y="126" width="12" height="156" rx="6" class="urethra"/>
+<ellipse cx="98" cy="185" rx="66" ry="52" class="bone"/>
+<ellipse cx="96" cy="188" rx="40" ry="30" class="foramen"/>
+<ellipse cx="262" cy="185" rx="66" ry="52" class="bone"/>
+<ellipse cx="264" cy="188" rx="40" ry="30" class="foramen"/>
+<rect x="168" y="150" width="24" height="50" rx="7" class="sym"/>
+<path d="M154,238 C162,250 198,250 206,238" class="tape"/>
+<path d="M154,238 L156,215" class="tape"/>
+<path d="M156,215 C156,170 136,140 136,70" class="tape dash"/>
+<path d="M136,70 L136,52" class="tape"/>
+<circle cx="136" cy="50" r="4" class="exit"/>
+<path d="M206,238 L204,215" class="tape"/>
+<path d="M204,215 C204,170 224,140 224,70" class="tape dash"/>
+<path d="M224,70 L224,52" class="tape"/>
+<circle cx="224" cy="50" r="4" class="exit"/>
+<text x="236" y="54" class="s">Sortie au-dessus du pubis</text>
+<text x="168" y="296" text-anchor="end" class="s">Urètre</text>
+<text x="214" y="264" class="s tl">Bandelette</text>
+<text x="30" y="120" class="s">Os pubien</text>
+<text x="264" y="126" text-anchor="middle" class="s">Trou obturé</text>
+<text x="560" y="26" text-anchor="middle" class="h">TOT (voie transobturatrice)</text>
+<ellipse cx="560" cy="100" rx="34" ry="28" class="bladder"/>
+<text x="560" y="104" text-anchor="middle" class="s">Vessie</text>
+<rect x="554" y="126" width="12" height="156" rx="6" class="urethra"/>
+<ellipse cx="478" cy="185" rx="66" ry="52" class="bone"/>
+<ellipse cx="476" cy="188" rx="40" ry="30" class="foramen"/>
+<ellipse cx="642" cy="185" rx="66" ry="52" class="bone"/>
+<ellipse cx="644" cy="188" rx="40" ry="30" class="foramen"/>
+<rect x="548" y="150" width="24" height="50" rx="7" class="sym"/>
+<path d="M534,238 C542,250 578,250 586,238" class="tape"/>
+<path d="M534,238 C510,228 490,205 470,190" class="tape"/>
+<path d="M470,190 C440,170 410,160 388,158" class="tape"/>
+<circle cx="388" cy="158" r="4" class="exit"/>
+<path d="M586,238 C610,228 630,205 650,190" class="tape"/>
+<path d="M650,190 C680,170 710,160 732,158" class="tape"/>
+<circle cx="732" cy="158" r="4" class="exit"/>
+<text x="736" y="140" text-anchor="end" class="s">Sortie au pli de l’aine</text>
+<text x="548" y="296" text-anchor="end" class="s">Urètre</text>
+<text x="526" y="268" text-anchor="end" class="s tl">Bandelette</text>
+<text x="410" y="120" class="s">Os pubien</text>
+<text x="644" y="266" text-anchor="middle" class="s">Trou obturé</text><line x1="370" y1="40" x2="370" y2="300" stroke="#eee"/><text x="370" y="330" text-anchor="middle" class="s">Schéma simplifié, pas à l’échelle. Trait pointillé : partie de la bandelette passant derrière l’os.</text></svg>
