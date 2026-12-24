@@ -83,6 +83,14 @@
  ]
 }
 </script>
+<style>
+@media (max-width: 640px) {
+  article .guide-table {max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+  article .guide-table table {width:100%;border-collapse:collapse}
+  article .guide-table th,article .guide-table td {padding:.5rem .42rem;font-size:.9rem;white-space:normal;overflow-wrap:anywhere;hyphens:auto;vertical-align:top;text-align:start}
+  article .guide-table th {background:var(--bg-soft,#f6eff5)}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#icerik">İçeriğe geç</a>
@@ -111,7 +119,7 @@
 <h2 id="normal-mi">Akıntım normal mi?</h2>
 <p>Şeffaf veya beyaz, kokusuz ve kaşıntı yapmayan akıntı normaldir. Yumurtlama döneminde artıp kayganlaşması, gebelikte ve doğum kontrol hapı kullanırken artması olağandır.</p>
 <h2 id="nedenler">Sık görülen nedenler</h2>
-<table class="result-table">
+<div class="guide-table"><table class="result-table">
 <thead><tr><th scope="col">Neden</th><th scope="col">Tipik belirtiler</th><th scope="col">Eşin tedavisi</th></tr></thead>
 <tbody>
 <tr><td>Mantar (kandida)</td><td>Kaşıntı, yanma, beyaz ve kesilmiş süt görünümünde akıntı</td><td>Rutin olarak gerekmez</td></tr>
@@ -120,7 +128,7 @@
 <tr><td>Klamidya ve gonore</td><td>Çoğu zaman belirti vermez; ara kanama, ilişkide ağrı, kasık ağrısı olabilir</td><td>Gerekir</td></tr>
 <tr><td>Menopoz sonrası incelme</td><td>Kuruluk, yanma, ilişkide ağrı</td><td>Gerekmez</td></tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="tani">Tanı nasıl konur?</h2>
 <p>Muayenede akıntı incelenir; gerektiğinde pH ölçümü, mikroskobik inceleme ve etkene yönelik testler yapılır. Bakteriyel vajinoz tanısında kültür önerilmez. Nedene bakılmadan kullanılan eczane ilaçları şikâyeti geçici olarak azaltabilir ancak doğru tanıyı geciktirebilir.</p>
 <h2 id="tekrarlayan">Tekrarlayan enfeksiyonlar</h2>

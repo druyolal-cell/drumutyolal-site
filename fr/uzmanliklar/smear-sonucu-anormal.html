@@ -109,6 +109,14 @@
  ]
 }
 </script>
+<style>
+@media (max-width: 640px) {
+  article .guide-table {max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+  article .guide-table table {width:100%;border-collapse:collapse}
+  article .guide-table th,article .guide-table td {padding:.5rem .42rem;font-size:.9rem;white-space:normal;overflow-wrap:anywhere;hyphens:auto;vertical-align:top;text-align:start}
+  article .guide-table th {background:var(--bg-soft,#f6eff5)}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#icerik">Aller au contenu</a>
@@ -135,7 +143,7 @@
   <p class="hpv-intro">Un frottis anormal <strong>ne signifie pas cancer.</strong> La plupart des résultats anormaux montrent des modifications des cellules du col dues au HPV, qui se développent sur des années. Le dépistage sert précisément à les détecter avant qu’elles n’évoluent vers un cancer.</p>
   <p>L’étape suivante dépend de l’abréviation figurant sur votre compte rendu et de votre résultat HPV. Si votre test HPV est aussi positif, consultez le <a href="/fr/uzmanliklar/hpv-pozitif">guide du test HPV positif</a>.</p>
   <h2 id="abreviations">Que signifie le terme de mon compte rendu ?</h2>
-  <table class="result-table">
+  <div class="guide-table"><table class="result-table">
     <thead><tr><th scope="col">Terme du compte rendu</th><th scope="col">Signification</th><th scope="col">Étape habituelle</th></tr></thead>
     <tbody>
       <tr><td><strong>NILM (absence de lésion intraépithéliale ou de malignité)</strong></td><td>Résultat normal</td><td>Intervalle de dépistage habituel</td></tr>
@@ -145,7 +153,7 @@
       <tr><td><strong>HSIL</strong></td><td>Lésion de haut grade</td><td>Colposcopie et biopsie ; dans certains cas, conisation directe</td></tr>
       <tr><td><strong>AGC</strong></td><td>Anomalie des cellules glandulaires du canal cervical</td><td>Colposcopie. Hors grossesse, l’ASCCP recommande un prélèvement du canal cervical et, à partir de 35 ans, de l’endomètre également. Avant 35 ans, ce dernier est aussi indiqué hors grossesse en cas de saignements anormaux, d’anovulation chronique ou d’obésité.</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>Ce tableau présente la démarche générale. Vos frottis et tests HPV antérieurs, votre âge et une grossesse peuvent modifier le plan. La décision finale est prise ensemble en consultation.</p>
   <h2 id="colposcopie">Que se passe-t-il si une colposcopie est nécessaire ?</h2>
   <p>La colposcopie est l’examen du col avec un instrument grossissant. Le Dr Umut Yolal la réalise à l’hôpital Özel Küçükçekmece <strong>sous sédation</strong> : cela peut réduire l’inconfort pendant l’examen.</p>

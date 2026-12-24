@@ -141,6 +141,14 @@
  ]
 }
 </script>
+<style>
+@media (max-width: 640px) {
+  article .guide-table {max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+  article .guide-table table {width:100%;border-collapse:collapse}
+  article .guide-table th,article .guide-table td {padding:.5rem .42rem;font-size:.9rem;white-space:normal;overflow-wrap:anywhere;hyphens:auto;vertical-align:top;text-align:start}
+  article .guide-table th {background:var(--bg-soft,#f6eff5)}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#icerik">Skip to content</a>
@@ -172,7 +180,7 @@
 
   <h2 id="next-step">Next step according to your result</h2>
   <p>The table shows the general approach. Your personal plan is agreed at the consultation, taking your previous results and history into account.</p>
-  <table class="result-table">
+  <div class="guide-table"><table class="result-table">
     <thead><tr><th scope="col">Your result</th><th scope="col">Usual next step</th></tr></thead>
     <tbody>
       <tr><td>HPV 16 or HPV 18 positive</td><td>Colposcopy, even if the smear is normal</td></tr>
@@ -181,7 +189,7 @@
       <tr><td>High-grade change on the smear (ASC-H, HSIL, AGC)</td><td>Colposcopy, whatever the HPV result</td></tr>
       <tr><td>HPV still positive at the 1-year check</td><td>Colposcopy</td></tr>
     </tbody>
-  </table>
+  </table></div>
 
   <h3>If you are positive for HPV 16 or 18</h3>
   <p>These two types cause about 70% of cervical cancers. For this reason, examining the cervix by <a href="/en/uzmanliklar/kolposkopi-leep">colposcopy</a> is recommended even if your smear is normal. Colposcopy is a short examination of the cervix with a magnifying instrument. Dr Umut Yolal performs it under sedation; if needed, a small tissue sample (biopsy) is taken in the same session.</p>

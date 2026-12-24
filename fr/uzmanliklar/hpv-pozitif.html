@@ -141,6 +141,14 @@
  ]
 }
 </script>
+<style>
+@media (max-width: 640px) {
+  article .guide-table {max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+  article .guide-table table {width:100%;border-collapse:collapse}
+  article .guide-table th,article .guide-table td {padding:.5rem .42rem;font-size:.9rem;white-space:normal;overflow-wrap:anywhere;hyphens:auto;vertical-align:top;text-align:start}
+  article .guide-table th {background:var(--bg-soft,#f6eff5)}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#icerik">Aller au contenu</a>
@@ -172,7 +180,7 @@
 
   <h2 id="etape-suivante">Étape suivante selon votre résultat</h2>
   <p>Le tableau présente la démarche générale. Votre plan personnel est décidé en consultation, en tenant compte de vos résultats antérieurs et de vos antécédents.</p>
-  <table class="result-table">
+  <div class="guide-table"><table class="result-table">
     <thead><tr><th scope="col">Votre résultat</th><th scope="col">Étape habituelle</th></tr></thead>
     <tbody>
       <tr><td>HPV 16 ou HPV 18 positif</td><td>Colposcopie, même si le frottis est normal</td></tr>
@@ -181,7 +189,7 @@
       <tr><td>Anomalie de haut grade au frottis (ASC-H, HSIL, AGC)</td><td>Colposcopie, quel que soit le résultat HPV</td></tr>
       <tr><td>HPV toujours positif au contrôle à 1 an</td><td>Colposcopie</td></tr>
     </tbody>
-  </table>
+  </table></div>
 
   <h3>Si vous êtes positive pour HPV 16 ou 18</h3>
   <p>Ces deux types sont responsables d’environ 70 % des cancers du col. C’est pourquoi un examen du col par <a href="/fr/uzmanliklar/kolposkopi-leep">colposcopie</a> est recommandé même si le frottis est normal. La colposcopie est un court examen du col avec un instrument grossissant. Le Dr Umut Yolal la réalise sous sédation ; si nécessaire, un petit prélèvement (biopsie) est fait au cours de la même séance.</p>

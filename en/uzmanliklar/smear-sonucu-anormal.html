@@ -109,6 +109,14 @@
  ]
 }
 </script>
+<style>
+@media (max-width: 640px) {
+  article .guide-table {max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+  article .guide-table table {width:100%;border-collapse:collapse}
+  article .guide-table th,article .guide-table td {padding:.5rem .42rem;font-size:.9rem;white-space:normal;overflow-wrap:anywhere;hyphens:auto;vertical-align:top;text-align:start}
+  article .guide-table th {background:var(--bg-soft,#f6eff5)}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#icerik">Skip to content</a>
@@ -135,7 +143,7 @@
   <p class="hpv-intro">An abnormal smear (Pap test) result <strong>does not mean cancer.</strong> Most abnormal results show changes in cervical cells caused by HPV that develop over years. Screening exists precisely to find these changes before they turn into cancer.</p>
   <p>The next step depends on the abbreviation in your report and on your HPV result. If your HPV test was also positive, see the <a href="/en/uzmanliklar/hpv-pozitif">positive HPV test guide</a>.</p>
   <h2 id="abbreviations">What does the term in my report mean?</h2>
-  <table class="result-table">
+  <div class="guide-table"><table class="result-table">
     <thead><tr><th scope="col">Term in the report</th><th scope="col">Meaning</th><th scope="col">Usual next step</th></tr></thead>
     <tbody>
       <tr><td><strong>NILM (negative for intraepithelial lesion or malignancy)</strong></td><td>Normal result</td><td>Routine screening interval</td></tr>
@@ -145,7 +153,7 @@
       <tr><td><strong>HSIL</strong></td><td>High-grade change</td><td>Colposcopy and biopsy; in some cases LEEP directly</td></tr>
       <tr><td><strong>AGC</strong></td><td>Change in the glandular cells of the cervical canal</td><td>Colposcopy. Outside pregnancy, ASCCP recommends sampling the cervical canal and, from age 35, the womb lining too. Younger patients with risks such as abnormal bleeding, chronic anovulation or obesity also need endometrial sampling outside pregnancy.</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>This table shows the general approach. Previous smear and HPV results, your age and pregnancy may change the plan. The final decision is made together at the consultation.</p>
   <h2 id="colposcopy">What happens if I need colposcopy?</h2>
   <p>Colposcopy is an examination of the cervix with a magnifying instrument. Dr Umut Yolal performs colposcopy at Özel Küçükçekmece Hospital <strong>under sedation</strong>: this can reduce discomfort during the procedure.</p>
