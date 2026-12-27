@@ -27,9 +27,15 @@
   tag.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(GA_ID);
   document.head.appendChild(tag);
 
+  function langCode(){
+    var code=(document.documentElement.lang||'tr').slice(0,2).toLowerCase();
+    return code==='en'||code==='fr'?code:'tr';
+  }
+
   window.trackContact=function(eventName,method){
     window.gtag('event',eventName,{
       contact_method:method,
+      site_language:langCode(),
       page_path:window.location.pathname,
       transport_type:'beacon'
     });
@@ -60,7 +66,7 @@ document.addEventListener('DOMContentLoaded',function(){
     });
   }
 
-  var lang=(document.documentElement.lang||'tr').slice(0,2);
+  var lang=(document.documentElement.lang||'tr').slice(0,2).toLowerCase();
   var TEXTS={
     tr:{label:'Çerez tercihleri',text:'Site kullanımını ve reklamlarımızın performansını ölçmek için analiz ve reklam ölçüm çerezleri kullanmak istiyoruz. Bu izin reklam kişiselleştirmesi için kullanılmaz. Reddetmeniz siteyi kullanmanızı engellemez.',link:'/cerez-politikasi',linkText:'Çerez Politikası',deny:'Reddet',accept:'Kabul et'},
     en:{label:'Cookie preferences',text:'We would like to use analytics and advertising measurement cookies to understand how the site is used and how our ads perform. This consent is not used for personalised advertising. Declining does not stop you from using the site.',link:'/en/cerez-politikasi',linkText:'Cookie policy',deny:'Decline',accept:'Accept'},
@@ -167,12 +173,34 @@ document.addEventListener('DOMContentLoaded',function(){
 
   // Formu WhatsApp mesajina donustur
   var WA = '905454717579';
+  var formTexts={
+    tr:{
+      required:'Lütfen ad soyad ve telefon bilgilerinizi giriniz.',
+      phone:'Türkiye numaranızı 10 haneli veya başında 0 ile girin. Yurt dışı için +ülke kodunu kullanın.',
+      consent:'Devam etmek için özel nitelikli kişisel verilerin işlenmesine ilişkin açık rıza onayını işaretlemeniz gerekir.',
+      intro:'Merhaba, web siteniz üzerinden yazıyorum.',
+      name:'Ad Soyad: ',tel:'Telefon: ',subject:'Konu: ',message:'Mesaj: '
+    },
+    en:{
+      required:'Please enter your full name and phone number.',
+      phone:'Enter a 10-digit Turkish number (optional leading 0), or an international number with +country code.',
+      consent:'To continue, please tick the box to give explicit consent to the processing of special categories of personal data.',
+      intro:'Hello, I am contacting you through your website.',
+      name:'Full name: ',tel:'Phone: ',subject:'Subject: ',message:'Message: '
+    },
+    fr:{
+      required:'Veuillez indiquer votre nom complet et votre numéro de téléphone.',
+      phone:'Pour un numéro turc, saisissez 10 chiffres, éventuellement précédés d’un 0. Pour un autre pays, ajoutez le signe + et l’indicatif du pays.',
+      consent:'Pour continuer, cochez la case pour consentir explicitement au traitement de vos données personnelles sensibles.',
+      intro:'Bonjour, je vous contacte via votre site internet.',
+      name:'Nom complet : ',tel:'Téléphone : ',subject:'Objet : ',message:'Message : '
+    }
+  };
+  var copy=formTexts[lang]||formTexts.tr;
   document.querySelectorAll('form.wa-form').forEach(function(f){
     var phone=f.querySelector('[name="telefon"]');
     var phoneFeedback=f.querySelector('[id="telefon-hata"]');
-    var phoneError=document.documentElement.lang==='en'
-      ?'Enter a 10-digit Turkish number (optional leading 0), or an international number with +country code.'
-      :'Türkiye numaranızı 10 haneli veya başında 0 ile girin. Yurt dışı için +ülke kodunu kullanın.';
+    var phoneError=copy.phone;
     function validatePhone(){
       if(!phone)return true;
       var valid=!!normalizeContactPhone(phone.value);
@@ -200,18 +228,17 @@ document.addEventListener('DOMContentLoaded',function(){
       var g=function(n){var el=f.querySelector('[name="'+n+'"]');return el?el.value.trim():'';};
       var ad=g('ad_soyad'), tel=g('telefon'), konu=g('konu'), mesaj=g('mesaj');
       var ok=f.querySelector('[name="onay"]');
-      if(!ad||!tel){alert('Lütfen ad soyad ve telefon bilgilerinizi giriniz.');return;}
+      if(!ad||!tel){alert(copy.required);return;}
       if(!validatePhone()){
         phone.reportValidity();
         phone.focus();
         return;
       }
       tel=normalizeContactPhone(tel);
-      if(ok&&!ok.checked){alert('Devam etmek için özel nitelikli kişisel verilerin işlenmesine ilişkin açık rıza onayını işaretlemeniz gerekir.');return;}
-      var t='Merhaba, web siteniz üzerinden yazıyorum.\n\n';
-      t+='Ad Soyad: '+ad+'\nTelefon: '+tel;
-      if(konu) t+='\nKonu: '+konu;
-      if(mesaj) t+='\n\nMesaj: '+mesaj;
+      if(ok&&!ok.checked){alert(copy.consent);return;}
+      var t=copy.intro+'\n\n'+copy.name+ad+'\n'+copy.tel+tel;
+      if(konu) t+='\n'+copy.subject+konu;
+      if(mesaj) t+='\n\n'+copy.message+mesaj;
       window.trackContact('whatsapp_form_submit','whatsapp_form');
       window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank');
     });
