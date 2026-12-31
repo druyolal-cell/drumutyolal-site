@@ -220,3 +220,14 @@ article details p{padding:0 1.3rem 1.1rem}
   .mobile-contact-directions{background:var(--primary-dark)}
   .mobile-contact-appointments{background:var(--btn)}
 }
+
+/* kısa videolar (YouTube Shorts): kapak resmi görünür, video yalnızca ortadaki oynat düğmesine basınca sayfada açılır */
+.short-videos{margin:2.5rem 0 1.5rem}
+.short-video-grid{display:flex;flex-wrap:wrap;gap:1.25rem}
+.short-video{flex:0 1 280px;margin:0}
+.short-video .video-consent,.short-video iframe{display:block;width:100%;aspect-ratio:9/16;border:0;border-radius:16px;overflow:hidden;background:#000}
+.short-video .video-play{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:#000;cursor:pointer}
+.short-video .video-play img{display:block;width:100%;height:100%;object-fit:cover}
+.short-video .video-play-icon{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 4px 18px rgba(0,0,0,.35);transition:transform .15s}
+.short-video .video-play-icon::after{content:"";position:absolute;left:29px;top:21px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent var(--primary-dark)}
+.short-video .video-play:hover .video-play-icon,.short-video .video-play:focus-visible .video-play-icon{transform:scale(1.08)}

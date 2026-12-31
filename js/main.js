@@ -111,6 +111,23 @@ document.addEventListener('DOMContentLoaded',function(){
     box.replaceWith(f);
   });
 
+  // Kısa video (YouTube) yalnızca ziyaretçi "Videoyu oynat" dediğinde, çerezsiz youtube-nocookie adresinden yüklenir
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('[data-video-load]');
+    if(!btn)return;
+    var box=btn.closest('.video-consent');
+    if(!box)return;
+    var id=box.getAttribute('data-video-id');
+    if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';
+    f.title=box.getAttribute('data-video-title')||'Video';
+    f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');
+    f.setAttribute('allowfullscreen','');
+    f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+    box.replaceWith(f);
+  });
+
   // KVKK sayfasındaki "Çerez tercihlerimi değiştir" düğmesi: izni geri al ve tercih penceresini yeniden göster
   document.addEventListener('click',function(e){
     var reset=e.target.closest('[data-cookie-reset]');
